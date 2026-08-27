@@ -1,0 +1,13 @@
+REKOD SEJARAH PESAKIT KLINIK
+----------------------------------------
+1. NAMA: Ahmad Ali
+   - Berat: 45.0 kg
+   - Tinggi: 1.70 m
+   - BMI: 15.57
+   - Status: Kurang berat badan
+
+2. NAMA: Siti Sarah
+   - Berat: 60.0 kg
+   - Tinggi: 1.65 m
+   - BMI: 22.04
+   - Status: Berat badan normal
